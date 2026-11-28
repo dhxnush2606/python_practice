@@ -1,0 +1,10 @@
+hello
+python 
+hi java 
+hi python 
+hello java 
+learning file handling 
+quit 
+hi python 
+hello java 
+learning file handling 
